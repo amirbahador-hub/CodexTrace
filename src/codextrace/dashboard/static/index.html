@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CodexTrace</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>CodexTrace</h1>
+        <p>OpenTelemetry-native traces for AI engineering workflows</p>
+      </div>
+      <button id="reset-demo" type="button">Reset Demo</button>
+    </header>
+
+    <main>
+      <section class="metrics" id="metrics"></section>
+
+      <section class="layout">
+        <aside class="workflow-list">
+          <h2>Workflows</h2>
+          <div id="workflows"></div>
+        </aside>
+
+        <section class="detail">
+          <div class="detail-head">
+            <div>
+              <h2 id="workflow-title">Workflow</h2>
+              <p id="workflow-meta"></p>
+            </div>
+          </div>
+          <div id="timeline" class="timeline"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
